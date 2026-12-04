@@ -63,7 +63,7 @@
       var queryLang = new URLSearchParams(window.location.search).get('lang');
       var markdown = {
         de: `# Datenschutzerklärung für die Drink With Me App
-**Stand: 26. November 2026**
+**Stand: 4. Dezember 2026**
 
 Diese Datenschutzerklärung erläutert, wie personenbezogene Daten bei der Nutzung der mobilen Anwendung **Drink With Me** („die App“, „wir“, „uns“) verarbeitet werden. Für die Website gibt es eine eigene Datenschutzerklärung.
 
@@ -80,6 +80,7 @@ Die App ist nur für Personen ab 18 Jahren. Dein Geburtsdatum wird bei der Regis
 ### Konto und Anmeldung
 - E-Mail-Adresse, Benutzer-Kennung und die Art der Anmeldung (E-Mail mit Einmalcode, Apple oder Google).
 - Die Anmeldung läuft über **Microsoft Entra External ID**. Bei Apple oder Google authentifiziert dich der jeweilige Anbieter und übermittelt uns die Angaben, die für dein Konto nötig sind. Apple-Adressen mit „E-Mail verbergen“ behandeln wir als eigene Adresse.
+- Meldest du dich per E-Mail an, versenden wir die Mail mit dem Einmalcode über **Microsoft Azure Communication Services**. Dabei werden deine E-Mail-Adresse, der Code und Zustellinformationen verarbeitet.
 - Pro E-Mail-Adresse gibt es ein Konto. Meldest du dich mit einer zweiten Anmeldeart und derselben Adresse an, verknüpfen wir die Konten nicht und weisen dich auf die erste Anmeldeart hin.
 - Mit der Registrierung bestätigst du die Nutzungsbedingungen; wir speichern die akzeptierte Version.
 
@@ -133,7 +134,7 @@ Wir treffen keine Entscheidungen, die dir gegenüber rechtliche Wirkung entfalte
 Kamera und Fotos (Profilfotos, Drinkfoto, Selfie), Standort („Beim Verwenden der App“, nie im Hintergrund), Mitteilungen und lokaler Speicher (Spracheinstellung, Erscheinungsbild, Zwischenstand der Registrierung) nur, soweit für die jeweilige Funktion nötig oder von dir erlaubt (§ 25 TDDDG). Berechtigungen kannst du jederzeit in den Einstellungen deines Betriebssystems widerrufen.
 
 ## 6. Empfänger und Dienstleister
-- **Microsoft:** Azure (Hosting in der Region Nordeuropa), Entra External ID (Anmeldung), Azure Maps (Ortssuche und Bestimmung deiner Gegend).
+- **Microsoft:** Azure (Hosting in der Region Nordeuropa), Entra External ID (Anmeldung), Azure Communication Services (Versand der Code-Mail, Datenstandort Europa), Azure Maps (Ortssuche und Bestimmung deiner Gegend).
 - **Google:** Firebase Cloud Messaging, Firebase Crashlytics; Anmeldung mit Google.
 - **Apple:** Push-Dienst; Anmeldung mit Apple.
 - **GitHub:** Auslieferung der Kartenstile.
@@ -158,7 +159,7 @@ Auskunft, Berichtigung, Löschung, Einschränkung, Datenübertragbarkeit, Widers
 ## 10. Änderungen
 Das Datum oben gibt den Stand an. Wesentliche Änderungen kündigen wir in der App an.`,
         en: `# Privacy Policy for the Drink With Me App
-**Last updated: November 26, 2026**
+**Last updated: December 4, 2026**
 
 This policy explains how personal data is processed when you use the mobile app **Drink With Me** (“the app”, “we”, “us”). The website has its own privacy policy.
 
@@ -175,6 +176,7 @@ The app is for people aged 18 and over. We check your date of birth at sign-up; 
 ### Account and sign-in
 - Email address, user ID and the sign-in method (email with a one-time code, Apple or Google).
 - Sign-in runs through **Microsoft Entra External ID**. With Apple or Google, that provider authenticates you and passes us what we need for your account. Apple “Hide My Email” addresses count as their own address.
+- If you sign in by email, we send the email with the one-time code through **Microsoft Azure Communication Services**, which processes your email address, the code and delivery information.
 - There is one account per email address. If you sign in with a second method and the same address, we do not link the accounts and point you to the first method.
 - By registering you accept the terms of use; we store the accepted version.
 
@@ -228,7 +230,7 @@ We make no decisions based solely on automated processing that have legal effect
 Camera and photos (profile photos, drink photo, selfie), location (“while using the app”, never in the background), notifications and local storage (language, appearance, sign-up progress) only as needed for the feature or as you allow (§ 25 TDDDG). You can revoke permissions at any time in your operating system settings.
 
 ## 6. Recipients and service providers
-- **Microsoft:** Azure (hosting in the North Europe region), Entra External ID (sign-in), Azure Maps (place search and working out your area).
+- **Microsoft:** Azure (hosting in the North Europe region), Entra External ID (sign-in), Azure Communication Services (sending the code email, data stored in Europe), Azure Maps (place search and working out your area).
 - **Google:** Firebase Cloud Messaging, Firebase Crashlytics; Sign in with Google.
 - **Apple:** push service; Sign in with Apple.
 - **GitHub:** delivery of the map styles.
